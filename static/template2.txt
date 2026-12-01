@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>website</title>
+<link href="static/style.css" rel="stylesheet" />
+	</head>
+	<body>
+	<nav class="navbar">
+	<ul class="link-list">
+<li><a href="index.html" class="abbreviate">movies / shows</a></li></ul></nav><h1><newname></h1><div class="track-card"><h3><newname></h3><audio controls src="static/songs/<newfile>" type="audio/mpeg"></audio></div><nav class="navbar"><ul class="link-list"><songlist>
